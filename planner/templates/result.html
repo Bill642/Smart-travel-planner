@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trip Plan</title>
+</head>
+<body>
+    <h1>Trip to {{ destination }}</h1>
+    <p>Weather: {{ weather }}</p>
+    <h2>Suggested Places:</h2>
+    <ul>
+        {% for place in places %}
+            <li>{{ place }}</li>
+        {% endfor %}
+    </ul>
+    <h2>Suggested Hotels:</h2>
+    <ul>
+        {% for hotel in hotels %}
+            <li>{{ hotel }}</li>
+        {% endfor %}
+    </ul>
+    <h2>Flight Options:</h2>
+    <ul>
+        {% for flight in flights %}
+            <li>{{ flight }}</li>
+        {% endfor %}
+    </ul>
+    <h2>Itinerary:</h2>
+    <p>{{ itinerary }}</p>
+</body>
+</html>
